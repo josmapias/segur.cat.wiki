@@ -1,3 +1,9 @@
 Segur.cat wiki!
 
-Frau
+Ransomware
+Passwords
+Phising
+Plataformes E-Learning
+OSINT
+
+
