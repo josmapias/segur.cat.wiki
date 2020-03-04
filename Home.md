@@ -1,15 +1,20 @@
 # Segur.cat wiki!
-![](https://i.imgur.com/Vm7smnU.png)
+Plataforma per al foment i conscienciació de la seguretat informàtica
 
-Ransomware
+![](https://i.imgur.com/Sa9E0Pq.png)
 
-Passwords
+**Ransomware**
 
-Phising
+**Passwords**
 
-Plataformes E-Learning
+**Phising**
 
-OSINT
+**E-Learning**
+
+**OSINT**
+
+Navegadors
+
 
 
 
