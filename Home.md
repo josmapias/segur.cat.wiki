@@ -1,4 +1,5 @@
 # Segur.cat wiki!
+![](https://i.imgur.com/Vm7smnU.png)
 
 Ransomware
 
